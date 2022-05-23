@@ -15,3 +15,4 @@ Direct Messaging via private servers
 Bonus
 * adding permissions to create/delete channels
 * Pin
+* AWS upload for photos
