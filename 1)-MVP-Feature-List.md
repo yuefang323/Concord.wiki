@@ -15,7 +15,7 @@
 * On the nav/sidebar, there is a "+" button to join or create server
 * To join a server, there will be a dropdown list of current servers to join
 * Only creator can edit server profile
-* on the right side of server view, display current members
+* On the right side of server view, display current members
 
 ## 4. Channels
 * Users can create, update, delete their own channels. Server creator can also update and delete that channel
