@@ -1,5 +1,5 @@
 Database schema
-[Database schema](https://dbdiagram.io/d/628d526cf040f104c18da26f)
+[[Database schema](https://dbdiagram.io/d/628d526cf040f104c18da26f)](https://dbdiagram.io/d/628d526cf040f104c18da26f)
 
 ![Screen Shot 2022-05-24 at 5 58 14 PM](https://user-images.githubusercontent.com/97005157/170155910-12fcffba-843f-416e-83fb-f516aae5ac8f.png)
 
