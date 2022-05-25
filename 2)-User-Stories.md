@@ -103,4 +103,40 @@ Acceptance Criteria:
 
 ### Update Channels
 
+## Chats
+
+### create a chat message
+
+* As a logged in user,  I want to be able to chat in any of the existing channels of the current server.
+
+* Acceptance Criteria:
+
+    - [ ] The user should be able to type a message in a input bar.
+    - [ ] Pressing the enter key will send the message to the current channel that the user is in.
+
+### read chat messages
+
+* As a logged in user, I want to be able to view all messages in each channel from people that are currently in the server.
+
+* Acceptance Criteria:
+   - [ ] The chat section appears in the middle of the page where you can see all of the other user's messages.
+   - [ ] A chat can contain different messages of multiple users.
+
+
+### update chat message
+
+* As a logged in user, I want to be able to edit my messages in case of a mistake.
+
+* Acceptance Criteria:
+    - [ ] An edit button will appear on each message that allows the user to edit the single message.
+    - [ ] When the user clicks on the edit button,  an input containing the existing message will appear.  The existing message can be edited to the users liking.
+
+
+### delete chat message
+
+* As a logged in user, I want to be able to delete my messages.
+
+* Acceptance Criteria:
+    - [ ] A delete button will appear on each message that allows the user to delete the desired message.
+    - [ ] When the user clicks on the delete button, it will remove the single message the user wrote.
 
