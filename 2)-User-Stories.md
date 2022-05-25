@@ -3,7 +3,7 @@
 ## Users Functions
 ### Create
 * As a user, I would like to access the functionalities provided by Concord.
-Acceptance Criteria:
+**Acceptance Criteria:**
 - [ ] At the splash page, I would like to Sign up with Concord to access the functionalities
 - [ ] I can click the Login/Signup button on the top right corner, which will prompt me to sign up page
 - [ ] I need to fill out my email(unique), username(unique), password
@@ -12,14 +12,14 @@ Acceptance Criteria:
 
 ### Login
 * As a user with account, I would like to be able to log in
-Acceptance Criteria:
+**Acceptance Criteria:**
 - [ ] At the top right corner of the splash page, there is a Login button that prompt me to login page
 - [ ] I need to enter my email or username, password to login
 - [ ] If my information does not match, I get an error message "Invalid user information"
 
 ### Edit user profile
 * As a user with account, I would like to be able to edit my user profile
-Acceptance Criteria:
+**Acceptance Criteria:**
 - [ ] After I logged in, I see my avatar a the bottom of every channel. I can click the gear icon to go to my user profile
 - [ ] In my user profile, I can edit my username.
 - [ ] I can also edit email, avatar, about me
@@ -28,7 +28,7 @@ Acceptance Criteria:
 
 ### Logout
 * As a user with account, I would like to be able to log out
-Acceptance Criteria:
+**Acceptance Criteria:**
 - [ ] The logout button is  at the bottom of nav/sidebar, looking like the last server icon
 - [ ] Clicking on the logout icon will log me out and take me to login page
 
