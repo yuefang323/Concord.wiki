@@ -6,9 +6,9 @@
 Acceptance Criteria:
 - [ ] At the splash page, I would like to Sign up with Concord to access the functionalities
 - [ ] I can click the Login/Signup button on the top right corner, which will prompt me to sign up page
-- [ ] I need to fill out my email(unique), username, password, date of birth
+- [ ] I need to fill out my email(unique), username(unique), password
 - [ ] At the bottom of sign up page, there is also a shortcut link to login page
-- [ ] If the email is not unique, I get an error message saying it already exists
+- [ ] If the email or username is not unique, I get an error message saying it already exists
 
 ### Login
 * As a user with account, I would like to be able to log in
@@ -21,8 +21,9 @@ Acceptance Criteria:
 * As a user with account, I would like to be able to edit my user profile
 Acceptance Criteria:
 - [ ] After I logged in, I see my avatar a the bottom of every channel. I can click the gear icon to go to my user profile
-- [ ] In my user profile, I can edit my username. There is "#9999" after my username. This is how they make sure my username is unique
+- [ ] In my user profile, I can edit my username.
 - [ ] I can also edit email, avatar, about me
+- [ ] If other user are using the new username that I want to use, I will get a error message "username already exists"
 
 
 ### Logout
