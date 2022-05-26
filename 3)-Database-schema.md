@@ -1,7 +1,6 @@
 Database schema
 [[Database schema](https://dbdiagram.io/d/628d526cf040f104c18da26f)](https://dbdiagram.io/d/628d526cf040f104c18da26f)
-
-![Screen Shot 2022-05-26 at 3 00 19 PM](https://user-images.githubusercontent.com/97005157/170587054-bd83a028-30a7-4fd0-8f1b-033cf901dd1b.png)
+![Screen Shot 2022-05-26 at 3 09 26 PM](https://user-images.githubusercontent.com/97005157/170588045-39fe11de-a5a1-43b4-8239-84bdcc5a0409.png)
 
 
 ```
@@ -9,7 +8,7 @@ table Users{
   id integer pk
   username varchar(50) [not null, unique] 
   email varchar(256) [not null, unique] 
-  hashedPassword varchar(256) [not null]
+  hashed_password varchar(256) [not null]
   avatar text
   about text
 }
