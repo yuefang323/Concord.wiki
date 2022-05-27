@@ -1,6 +1,6 @@
-1. seed database
-1. Redux store, normalization
-1. backend to process routing
+1. seed database - Lincoln
+2. Redux store, normalization - Frances
+3. backend to process routing - Fang
 sidebar that loads everything
 
 https://redux.js.org/usage/structuring-reducers/normalizing-state-shape
