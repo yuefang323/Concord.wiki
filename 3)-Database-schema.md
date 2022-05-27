@@ -7,8 +7,8 @@ Database schema
 table Users{
   id integer pk
   username varchar(50) [not null, unique] 
-  email varchar(256) [not null, unique] 
-  hashed_password varchar(256) [not null]
+  email varchar(255) [not null, unique] 
+  hashed_password varchar(255) [not null]
   avatar text
   about text
 }
