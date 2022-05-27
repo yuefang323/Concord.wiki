@@ -16,7 +16,7 @@ servers: {byId: { users:[] }, allIds:{[]}}
 
 ## user - all channels under joined server
 ```js
-channels: {byId: {}, allIds:{[]}}
+channels: {byId: { chats: [] }, allIds:{[]}}
 ```
 
 ## user - all chats under joined server
@@ -26,7 +26,7 @@ chats: {byId: {}, allIds:{[]}}
 
 ## user - all private channels
 ```js
-prv_channels: {byId: {}, allIds:{[]}}
+prv_channels: {byId: { prv_chats: [] }, allIds:{[]}}
 ```
 
 ## user - all private chats
