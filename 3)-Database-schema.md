@@ -1,50 +1,53 @@
-Database schema
-[[Database schema](https://dbdiagram.io/d/628d526cf040f104c18da26f)](https://dbdiagram.io/d/628d526cf040f104c18da26f)
+## Concord Database schema
+https://dbdiagram.io/d/628d526cf040f104c18da26f
 <img width="772" alt="Screen Shot 2022-05-27 at 9 05 04 AM" src="https://user-images.githubusercontent.com/97005157/170736871-867db83f-d9fd-45a4-85ed-59da145263be.png">
 
+## `Users Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| username      | string(50)    | unique, not null |
+| email         | string(255)   | unique, not null |
+| hashed_password| string(255)  | not null |
+| avatar        | text          |     |
 
-```
-table Users{
-  id integer pk
-  username varchar(50) [not null, unique] 
-  email varchar(255) [not null, unique] 
-  hashed_password varchar(255) [not null]
-  avatar text
-}
-// friends
-// servers
-// channels
-// private_channels
-```
-```
-table Servers {
-  id integer pk
-  user_id integer [not null] // server creator
-  name varchar(50) [not null]
-  logo text
-  background text
-  description text
-}
-Ref: "Users"."id" < "Servers"."user_id"
-```
-```
-table Channels {
-  id integer pk
-  server_id integer [not null]
-  user_id integer [not null] // channel creator
-  name varchar(50) [not null]
-}
-Ref: "Servers"."id" < "Channels"."server_id"
-Ref: "Users"."id" < "Channels"."user_id"
-```
-```
-table Chats {
-  id integer pk
-  channel_id integer [not null]
-  user_id integer  [not null]
-  message text(2000)  [not null]
-  created_at datetime  [not null]
-}
+
+## `Servers Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| user_id       | integer       | not null |
+| name          | string(50)    | not null |
+| logo          | text          |  |
+| background    | text          |  |
+| description   | text          |  |
+
+* `user_id` references `users` table
+
+
+## `Channels Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| server_id     | integer       | not null |
+| user_id       | integer       | not null |
+| name          | string(50)    | not null |
+
+* `server_id` references `servers` table
+* `user_id` references `users` table
+
+## `Chats Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| channel_id    | integer       | not null |
+| user_id       | integer       | not null |
+| message       | text(2000)    | not null |
+| created_at    | datetime      | not null |
+
+* `channel_id` references `channels` table
+* `user_id` references `users` table
+
 Ref: "Channels"."id" < "Chats"."channel_id"
 Ref: "Users"."id" < "Chats"."user_id"
 ```
