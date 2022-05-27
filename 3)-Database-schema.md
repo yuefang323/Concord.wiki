@@ -1,6 +1,6 @@
 Database schema
 [[Database schema](https://dbdiagram.io/d/628d526cf040f104c18da26f)](https://dbdiagram.io/d/628d526cf040f104c18da26f)
-![Screen Shot 2022-05-26 at 3 09 26 PM](https://user-images.githubusercontent.com/97005157/170588045-39fe11de-a5a1-43b4-8239-84bdcc5a0409.png)
+<img width="772" alt="Screen Shot 2022-05-27 at 9 05 04 AM" src="https://user-images.githubusercontent.com/97005157/170736871-867db83f-d9fd-45a4-85ed-59da145263be.png">
 
 
 ```
@@ -10,7 +10,6 @@ table Users{
   email varchar(255) [not null, unique] 
   hashed_password varchar(255) [not null]
   avatar text
-  about text
 }
 // friends
 // servers
