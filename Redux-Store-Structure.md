@@ -3,6 +3,8 @@
 1. backend to process routing
 sidebar that loads everything
 
+https://redux.js.org/usage/structuring-reducers/normalizing-state-shape
+
 # What do we need to load
 ## user - id, username, avatar, email
 ```js
