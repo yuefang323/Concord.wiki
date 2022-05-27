@@ -21,8 +21,8 @@ https://dbdiagram.io/d/628d526cf040f104c18da26f
 | logo          | text          |  |
 | background    | text          |  |
 | description   | text          |  |
-
 * `user_id` references `users` table
+* user refers to the server creator/owner
 
 
 ## `Channels Table`
@@ -32,9 +32,10 @@ https://dbdiagram.io/d/628d526cf040f104c18da26f
 | server_id     | integer       | not null |
 | user_id       | integer       | not null |
 | name          | string(50)    | not null |
-
 * `server_id` references `servers` table
 * `user_id` references `users` table
+* user refers to the channel creator/owner
+
 
 ## `Chats Table`
 | column names  | data type     | details|
@@ -44,40 +45,42 @@ https://dbdiagram.io/d/628d526cf040f104c18da26f
 | user_id       | integer       | not null |
 | message       | text(2000)    | not null |
 | created_at    | datetime      | not null |
-
 * `channel_id` references `channels` table
 * `user_id` references `users` table
+* user refers to the chat message creator/owner
 
-Ref: "Channels"."id" < "Chats"."channel_id"
-Ref: "Users"."id" < "Chats"."user_id"
-```
-```
-table JoinServerUser {
-  server_id integer pk
-  user_id integer pk
-  joined_date date
-}
-Ref: "Servers"."id" < "JoinServerUser"."server_id"
-Ref: "Users"."id" < "JoinServerUser"."user_id"
-```
-```
 
-table PrivateChannels { // private channels
-  id integer pk
-  user_id integer
-  friend_id integer // user_id
-}
-// Ref: "PrivateServers"."id" < "PrivateChannels"."ps_id"
-Ref: "Users"."id" < "PrivateChannels"."friend_id"
-```
-```
-table PrivateChats { // private chats 
-  id integer pk
-  pc_id integer 
-  user_id integer // who ever's talking
-  message text(2000)
-  created_at date
-}
-Ref: "PrivateChannels"."id" < "PrivateChats"."pc_id"
-Ref: "Users"."id" < "PrivateChats"."user_id"
-```
+## `JoinServerUser Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| server_id     | integer       | PK, not null |
+| user_id       | integer       | PK, not null |
+| joined_data   | datetime      | not null |
+* `server_id` references `servers` table
+* `user_id` references `users` table
+* user refers to the current server member
+
+
+## `PrivateChannels Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| user_id       | integer       |  |
+| friend_id     | integer       |  |
+* `user_id` references `users` table
+* `friend_id` references `users` table
+* user refers to the private channel owner 
+* friend refers to the other user that joined the channel owner's private channel
+
+
+## `PrivateChats Table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| pc_id         | integer       |  |
+| user_id       | integer       |  |
+| message       | text(2000)    | not null |
+| created_at    | datetime      | not null |
+* `pc_id` references `privateChannels` table
+* `user_id` references `users` table
+* user refers to the private chat message creator
