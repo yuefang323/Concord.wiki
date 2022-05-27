@@ -1,19 +1,45 @@
-// seed database
-// Redux store, normalization
-// backend to process routing
-// sidebar that loads everything
+1. seed database
+1. Redux store, normalization
+1. backend to process routing
+sidebar that loads everything
 
-// What do we need to load
-// user - id, username, avatar
-// user: {}
-// user - all servers user joined
-// user - all channels under joined server
-// user - all chats under joined server
-// user - all private channals
-// user - all private chats
+# What do we need to load
+## user - id, username, avatar, email
+```js
+user: {}
+```
 
-// all servers not joined - so user can jon
-// not_joined_servers: { byId: {}, allIds:{}}
+## user - all servers user joined
+```js
+servers: {byId: { users:[] }, allIds:{[]}}
+```
 
-// all users in joined server - so user can setup private channel
-// users: { byId: {}, allIds: {}}
+## user - all channels under joined server
+```js
+channels: {byId: {}, allIds:{[]}}
+```
+
+## user - all chats under joined server
+```js
+chats: {byId: {}, allIds:{[]}}
+```
+
+## user - all private channels
+```js
+prv_channels: {byId: {}, allIds:{[]}}
+```
+
+## user - all private chats
+```js
+prv_chats: {byId:{}, allIds:{[]}}
+```
+
+## all servers not joined - so user can jon
+```js
+other_servers: { byId: {}, allIds:{}}
+```
+
+## all users in joined server - so user can setup private channel
+```js
+users: { byId: {}, allIds: {}}
+```
