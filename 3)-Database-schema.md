@@ -6,7 +6,7 @@ https://dbdiagram.io/d/628d526cf040f104c18da26f
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| username      | string(50)    | unique, not null |
+| username      | string(40)    | unique, not null |
 | email         | string(255)   | unique, not null |
 | hashed_password| string(255)  | not null |
 | avatar        | text          |     |
