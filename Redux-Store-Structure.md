@@ -13,7 +13,7 @@ https://redux.js.org/usage/structuring-reducers/normalizing-state-shape
 user: {}
 ```
 
-## user - all servers user joined
+## user - all servers
 ```js
 servers: {byId: { users:[] }, allIds:{[]}}
 ```
@@ -38,12 +38,12 @@ prv_channels: {byId: { prv_chats: [] }, allIds:{[]}}
 prv_chats: {byId:{}, allIds:{[]}}
 ```
 
-## all servers not joined - so user can jon
+## all servers joined 
 ```js
-other_servers: { byId: {}, allIds:{}}
+joined_servers: { byId: {}, allIds:{}}
 ```
 
-## all users in joined server - so user can setup private channel
+## all users - so user can setup private channel
 ```js
 users: { byId: {}, allIds: {}}
 ```
