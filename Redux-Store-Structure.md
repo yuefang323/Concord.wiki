@@ -5,8 +5,6 @@ sidebar that loads everything
 
 https://redux.js.org/usage/structuring-reducers/normalizing-state-shape
 
-![Screen Shot 2022-06-02 at 9 20 23 AM](https://user-images.githubusercontent.com/97005157/171678765-f51832fd-2247-495b-a5c2-50a4aa70576a.png)
-
 
 
 # What do we need to load
